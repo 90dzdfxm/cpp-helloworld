@@ -1,0 +1,4 @@
+.ssh/
+*.exe
+*.o
+hello
